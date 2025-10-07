@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online QR Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Online QR Generator</h1>
+        <div class="wrapper">
+            <div class="input-class">
+                <input type="text" placeholder="Enter text or URL to generate QR">
+            </div>
+            <div class="generate">
+                <button id = "generateBtn">Generate QR</button>
+            </div>
+            <p class="error-msg"></p>
+            <div class="qr hidden">
+                <img src="" alt="QR Code" class="QRImg">
+                 <a id="downloadBtn" class="download hidden" download="QRCode.png">Download QR</a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
